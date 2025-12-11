@@ -1,0 +1,8 @@
+{
+  "name": "EduCast - School Display System",
+  "description": "A comprehensive digital signage solution for schools featuring emergency alerts, bell scheduling, and AI-powered content management. Optimized for Kiosk mode.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
